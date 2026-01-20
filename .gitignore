@@ -1,0 +1,4 @@
+# Ignore a specific file
+privado.txt
+# Ignore a specific folder
+privada/
